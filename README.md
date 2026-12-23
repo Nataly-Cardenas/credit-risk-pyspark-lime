@@ -53,8 +53,7 @@ These are associations, not causes.
 | Interpretation | LIME on one wrong prediction of the model |
 | Comparison | Metrics, ROC curves and run times |
 
-> [!NOTE]
-> The notebook keeps the outputs of the exploration and preprocessing stages. The modeling, LIME and comparison cells include the code but not their results: they must be run to obtain them.
+> **Note:** The notebook keeps the outputs of the exploration and preprocessing stages. The modeling, LIME and comparison cells include the code but not their results: they must be run to obtain them.
 
 ## How to run it
 
@@ -138,8 +137,7 @@ flowchart LR
 | Interpretación | LIME sobre una predicción equivocada del modelo |
 | Comparación | Métricas, curvas ROC y tiempos de ejecución |
 
-> [!NOTE]
-> El notebook conserva las salidas de la exploración y del preprocesamiento. Las celdas de modelado, LIME y comparación incluyen el código, pero no sus resultados: hay que ejecutarlas para obtenerlos.
+> **Nota:** El notebook conserva las salidas de la exploración y del preprocesamiento. Las celdas de modelado, LIME y comparación incluyen el código, pero no sus resultados: hay que ejecutarlas para obtenerlos.
 
 ## Cómo ejecutarlo
 
